@@ -114,3 +114,7 @@ body {
     width: 24px;
     height: 24px;
 }
+
+.password-type a:hover {
+    color: #295971;
+}
